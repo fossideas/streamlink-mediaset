@@ -9,8 +9,6 @@ A [Streamlink](https://streamlink.github.io/) plugin to watch the live streams o
 
 The variants `en-directo` (Telecinco) and `endirecto` (Cuatro), and URLs without `www`, are also accepted.
 
-> **Region:** Spain. The streams are geo-restricted, so you will probably need a Spanish IP address.
-
 ## Installation
 
 1. Find or create your Streamlink user plugins folder:
